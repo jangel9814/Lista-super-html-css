@@ -5,28 +5,54 @@
        <meta name="description" content="Está página te muestra una lista de super"/>
        <meta name="robots" content="index,follow">
        <title>Lista de super</title>
+       <link rel="stylesheet" href="./css/style.css">
+       <title>Select</title>
        <meta name="viewport" content="width=device-width, inictial-scale=1.0">
-       <link rel="stlyesheet" href="./css/style.css">     
     </head>
     <body>
       <header>
         <h1>¡Lista del súper!</h1>
-        <h3>Esta página te muestra la lista del super</h3>
+        <h3>En esta página haces tu lista del super</h3>
+        <form action="">
+          <label for="fecha">
+            <span>Fecha de la compra</span>
+            <input type="date" id="fecha"/>
+          </label>
       </header>
       <main>
         <section>
           <ul>
-           <li>Frutas:</li>
+           <li class="titulo-categoria">Frutas:</li>
            <ol>
             <li>
-              Fresas
-              <img class="icono-lista" src="Imagenes/pexels-karolina-grabowska-4038803.jpg" alt="Icono de fresas" width="100">
+              <div>
+                  <label for="fruta 1">
+                  <input type="text" id="fruta 1" required/>
+                  </label>
+              </div>
             </li>
             <li>
-              Uvas
-              <img class="icono-lista" src="Imagenes/pexels-suzyhazelwood-1098537.jpg" alt="Icono de uvas" width="100">
+              <div>
+                  <label for="fruta 2">
+                  <input list="frutas"/>
+                  </label>
+                  <datalist id="frutas">
+                    <option value="Fresas"></option>
+                    <option value="Uvas"></option>
+                    <option value="Mandarinas"></option>
+                    <option value="Naranjas"></option>
+                    <option value="Tomates"></option>
+                    <option value="Guayabas"></option>
+                  </datalist>
+              </div>
             </li>
-            <li><a href="https://www.istockphoto.com/es/search/2/image-film?phrase=mandarina" target="_blank">Mandarinas</a></li>
+            <li>
+              <div>
+                  <label for="fruta 3">
+                  <input type="text" id="fruta 3"/>
+                  </label>
+              </div>
+            </li>
            </ol> 
           </ul>
         </section>
@@ -34,9 +60,27 @@
           <ul>
            <li>Carnes/Proteína:</li>
            <ol>
-            <li>Pollo</li>
-            <li><a href="https://www.istockphoto.com/es/search/2/image-film?phrase=huevo" target="_blank">Huevo</a></li>
-            <li>Atún</li>
+            <li>
+              <div>
+                  <label for="carne 1">
+                  <input type="text" id="carne 1" required/>
+                  </label>
+              </div>
+            </li>
+            <li>
+              <div>
+                  <label for="carne 2">
+                  <input type="text" id="carne 2"/>
+                  </label>
+              </div>
+            </li>
+            <li>
+              <div>
+                  <label for="carne 3">
+                  <input type="text" id="carne 3"/>
+                  </label>
+              </div>
+            </li>
            </ol>
            </ul> 
         </section>
@@ -44,12 +88,32 @@
           <ul>
            <li>Higiene:</li>
            <ol>
-            <li><a href="https://www.istockphoto.com/es/search/2/image-film?phrase=cepillo+de+dientes" target="_blank">Cepillo dental</a></li>
-            <li>Jabón</li>
-            <li>Desodorante</li>
+            <li>
+              <div>
+                  <label for="higiene 1">
+                  <input type="text" id="higiene 1" required/>
+                  </label>
+              </div>
+            </li>
+            <li>
+              <div>
+                  <label for="higiene 2">
+                  <input type="text" id="higiene 2"/>
+                  </label>
+              </div>
+            </li>
+            <li>
+              <div>
+                  <label for="higiene 3">
+                  <input type="text" id="higiene 3"/>
+                  </label>
+              </div>
+            </li>
            </ol> 
            </ul>
-        </section>   
+        </section>
+        <input type="submit"/>
+        </form>
       </main>
       <footer>
         <p>Síguenos en nuestras redes</p>
